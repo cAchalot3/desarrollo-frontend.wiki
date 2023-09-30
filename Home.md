@@ -1,1 +1,1 @@
-Welcome to the desarrollo-frontend wiki!
+Este espacio es para consultar conceptos para convertirse en desarrolladores en el mundo IT
