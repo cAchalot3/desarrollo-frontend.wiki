@@ -1,6 +1,13 @@
 [Git](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#git)
+
+***
+
 [¿Qué es?](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#qu%C3%A9-es)
-Sistema de control de versiones distribuido. Permite rastrear los cambios en los archivos de tu proyecto a lo largo del tiempo, lo que facilita la colaboración y el mantenimiento del código.
+
+***
+
+Sistema de control de versiones distribuido. 
+Permite rastrear los cambios en los archivos de tu proyecto a lo largo del tiempo, lo que facilita la colaboración y el mantenimiento del código.
 
 [Instalación:](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#instalaci%C3%B3n)
 Primero, asegúrate de tener Git instalado en tu sistema. Puedes descargarlo desde el [sitio web oficial de Git](https://git-scm.com/downloads) e instalarlo siguiendo las instrucciones de tu sistema operativo.
