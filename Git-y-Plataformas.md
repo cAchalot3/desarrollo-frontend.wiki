@@ -1,8 +1,8 @@
-[Git](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#git)
+# [Git](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#git)
 
 ***
 
-[¿Qué es?](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#qu%C3%A9-es)
+# [¿Qué es?](https://github.com/nodo-eafit-frontend/frontend-20232-f03-workshop/wiki/Git-&-Plataformas#qu%C3%A9-es)
 
 ***
 
